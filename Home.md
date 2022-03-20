@@ -1,18 +1,17 @@
 Welcome to the udonarium wiki!
 
 ## How to publish
-```sh
-git checkout release
-```
+1. Change the current branch
+    ```sh
+    git checkout release
+    ```
 
-```sh
-git cherry-pick <commit to be deployed>
-```
+2. Cherry-pick commits to be deployed
+    ```sh
+    git cherry-pick <commit to be deployed>
+    ```
 
-```sh
-ng build --prod
-```
-
-```sh
-ngh --dir=dist/udonarium
-```
+3. Build for production and publish it
+    ```sh
+    ng build --prod && ngh --dir=dist/udonarium
+    ```
