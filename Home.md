@@ -15,3 +15,9 @@ Welcome to the udonarium wiki!
     ```sh
     ng build --prod && ngh --dir=dist/udonarium
     ```
+
+## Feature Requests
+* 山札を自分だけ見れるようにする
+* 山札のカード一覧画面でカーソル合わせたときに拡大表示
+* 複数カードを選択して一括処理
+* 山札からN枚引く
